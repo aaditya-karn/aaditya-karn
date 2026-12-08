@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F295D,50:1E40AF,100:2563EB&height=220&section=header&text=Aaditya%20Karn&font=Poppins&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Undergraduate%20Computer%20Engineering%20Student&descSize=18&descAlignY=58&descColor=BFDBFE&animation=slideIn&width=100%" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F295D,50:1E40AF,100:2563EB&height=200&section=header&text=Aaditya%20Karn&font=Poppins&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Undergraduate%20Computer%20Engineering%20Student&descSize=16&descAlignY=58&descColor=BFDBFE&animation=slideIn&width=100%" width="100%" />
 
 </div>
 
@@ -160,7 +160,7 @@ I am currently focused on learning and building my first projects. This space wi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aaditya-karn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&icon_color=60A5FA&text_color=BFDBFE" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=aadityakarn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&icon_color=60A5FA&text_color=BFDBFE" height="165" alt="GitHub Stats" />
 &nbsp;
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-karn&layout=compact&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&text_color=BFDBFE" height="165" alt="Top Languages" />
 
@@ -210,6 +210,6 @@ I am currently focused on learning and building my first projects. This space wi
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:2563EB,100:1E3A8A&height=120&section=footer&font=Poppins&text=Aaditya%20Karn&fontSize=24&fontColor=FFFFFF" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:2563EB,100:1E3A8A&height=120&section=footer&font=Poppins&text=Aaditya%20Karn&fontSize=18&fontColor=FFFFFF" width="100%" />
 
 </div>
