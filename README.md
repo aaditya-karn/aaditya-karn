@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F295D,50:1E40AF,100:2563EB&height=200&section=header&text=Aaditya%20Karn&font=Poppins&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Undergraduate%20Computer%20Engineering%20Student&descSize=16&descAlignY=58&descColor=BFDBFE&animation=slideIn&width=100%" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B192C,50:1E40AF,100:1E3E62&height=200&section=header&text=Aaditya%20Karn&fontFamily=Poppins&fontSize=40&fontColor=FFFFFF&fontAlignY=38&desc=Undergraduate%20Computer%20Engineering%20Student&descSize=20&descAlignY=58&descColor=BFDBFE&animation=slideIn&width=100%" width="100%" />
 
 </div>
 
@@ -160,7 +160,7 @@ I am currently focused on learning and building my first projects. This space wi
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=aadityakarn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&icon_color=60A5FA&text_color=BFDBFE" height="165" alt="GitHub Stats" />
+<img src="https://github-readme-stats.vercel.app/api?username=aaditya-karn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&icon_color=60A5FA&text_color=BFDBFE" height="165" alt="GitHub Stats" />
 &nbsp;
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-karn&layout=compact&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&text_color=BFDBFE" height="165" alt="Top Languages" />
 
@@ -188,11 +188,11 @@ I am currently focused on learning and building my first projects. This space wi
   <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/aaditya-k-1a58b136b/">
   <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 &nbsp;
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:aadityakarn1o8@gmail.com">
   <img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
