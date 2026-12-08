@@ -5,7 +5,7 @@
 <div align="center">
   <!-- Dynamic Typing SVG Header -->
   <a href="https://github.com/aaditya-karn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=100&lines=Hi%2C+I'm+Aaditya+Karn;Computer+Engineering+Student+%7C+Tech+Enthusiast" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=90&lines=Hi%2C+I'm+Aaditya+Karn;Computer+Engineering+Student+%7C+Tech+Enthusiast" alt="Typing SVG" />
   </a>
 
   <p align="center">
@@ -134,8 +134,8 @@ As a beginner in computer engineering, I follow a structured progression to buil
 <div align="center">
   <!-- GitHub Profile Summary & Top Languages -->
   <p>
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=aaditya-karn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="Aaditya Karn's GitHub Stats" />
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-karn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
+    <img height="175em" src="https://github-readme-stats-fast.vercel.app/api?username=aaditya-karn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="Aaditya Karn's GitHub Stats" />
+    <img height="175em" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=aaditya-karn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
   </p>
 
   <!-- GitHub Contribution Streak -->
@@ -152,9 +152,7 @@ As a beginner in computer engineering, I follow a structured progression to buil
 
 ## Contribution Activity
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aaditya-karn&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Aaditya Karn's Contribution Graph" />
-</div>
+> Active commits, repositories, and daily coding streaks are tracked directly on my [GitHub Profile](https://github.com/aaditya-karn).
 
 <br />
 
@@ -196,15 +194,4 @@ I am always open to connecting with fellow students, developers, and mentors to 
 
 <!--
 **aaditya-karn/aaditya-karn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
 -->
