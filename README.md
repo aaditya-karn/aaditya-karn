@@ -1,210 +1,202 @@
-<!-- ======================================================================= -->
-<!-- 1. HERO SECTION                                                         -->
-<!-- ======================================================================= -->
+<div align="center">
+  <!-- Header Banner -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F295D,50:1E40AF,100:2563EB&height=220&section=header&text=Aaditya%20Karn&font=Montserrat&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Undergraduate%20Computer%20Engineering%20Student&descFont=Montserrat&descSize=18&descAlignY=58&descColor=BFDBFE&animation=slideIn" width="100%" />
+</div>
 
 <div align="center">
-  <!-- Dynamic Typing SVG Header -->
-  <a href="https://github.com/aaditya-karn">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&repeat=false&width=700&height=100&lines=Hi%2C+I'm+Aaditya+Karn;Computer+Engineering+Student+%7C+Tech+Enthusiast" alt="Typing SVG" />
-  </a>
-
-  <p align="center">
-    <strong>First-Year Computer Engineering Student at ERC Dharan, Nepal</strong><br />
-    Building a strong foundation in programming, exploring software development, and stepping into the world of Artificial Intelligence.
-  </p>
-
-  <!-- Profile Visitor Counter & Status Badges -->
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=aaditya-karn&label=Profile%20Views&color=0ea5e9&style=flat-square" alt="Profile Views" />
-    <img src="https://img.shields.io/badge/Focus-Computer%20Engineering-1e293b?style=flat-square&logo=academia&logoColor=38bdf8" alt="Computer Engineering" />
-    <img src="https://img.shields.io/badge/Status-Learning%20%26%20Building-1e293b?style=flat-square&logo=github&logoColor=38bdf8" alt="Learning & Building" />
+  <!-- Animated Greeting -->
+  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=700&size=30&pause=100000&color=3B82F6&center=true&vCenter=true&width=760&lines=Hello+World%2C+my+name+is+Aaditya!" alt="Typing animation" />
+  <br/>
+  <h3>Undergraduate Computer Engineering Student</h3>
+  <p><strong>Aspiring Developer · Exploring AI &amp; Emerging Technologies</strong></p>
+  <p><em>"Learning, building, and evolving through technology."</em></p>
+  <br/>
+  <p>
+    <img src="https://komarev.com/ghpvc/?username=aaditya-karn&label=Profile%20Views&color=3B82F6&style=flat-square" alt="Profile views" />
+    &nbsp;
+    <img src="https://img.shields.io/badge/Status-Currently%20Learning-2563EB?style=flat-square&logo=bookstack&logoColor=white" alt="Currently Learning" />
   </p>
 </div>
 
-<br />
+<br/>
 
-<!-- ======================================================================= -->
-<!-- 2. ABOUT ME                                                             -->
-<!-- ======================================================================= -->
+---
+
+<br/>
 
 ## About Me
 
-I am **Aaditya Karn**, a first-year Computer Engineering student at **Purwanchal Campus (ERC), Dharan**. I am driven by curiosity about how modern software and intelligent systems work under the hood.
+I am an undergraduate Computer Engineering student at , building a strong foundation in programming and computer fundamentals. My journey in development is just beginning, and I am driven by curiosity, consistency, and a genuine love for understanding how technology works.
 
-- **Current Focus:** Mastering core programming fundamentals, structured problem-solving, and version control workflows.
-- **Academic Background:** Pursuing a Bachelor's degree in Computer Engineering, building strong analytical and computational foundations.
-- **Areas of Interest:** Software Development, Artificial Intelligence (AI), Machine Learning, Data Science, and Cybersecurity.
-- **Mindset:** Focused on consistent daily learning, hands-on experimentation, and turning theoretical concepts into practical projects.
+I am particularly interested in **software development** and **Artificial Intelligence**, and I enjoy exploring new tools, concepts, and systems to deepen my understanding. Over time, I hope to expand into **Machine Learning**, **Cybersecurity**, and **Data Science**.
 
-<br />
+I believe in continuous learning, hands-on practice, and steady growth — one line of code at a time.
 
-<!-- ======================================================================= -->
-<!-- 3. TECHNOLOGIES & TOOLS                                                 -->
-<!-- ======================================================================= -->
+<br/>
 
-## Technologies & Tools
+---
 
-My technical toolkit is organized by my current familiarity and the roadmap I am actively following:
+<br/>
+
+## Technology Stack
+
+A clear separation between what I am familiar with, what I am currently learning, and what I aspire to explore.
 
 ### Currently Familiar With
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML and CSS" />
-  </a>
-</p>
 
-- **Web & Fundamentals:** HTML5, CSS3, Basic Programming Logic, and Computer Fundamentals.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML, CSS" />
+  <br/>
+  <img src="https://img.shields.io/badge/Basic%20Programming-2563EB?style=flat-square" alt="Basic Programming" />
+</div>
 
 ### Currently Learning
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,git,github,vscode&theme=dark" alt="C, Git, GitHub, VS Code" />
-  </a>
-</p>
 
-- **Core Programming & Workflow:** C Programming, Git Version Control, GitHub Collaboration, and VS Code.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,git,github&theme=dark" alt="C, Git, GitHub" />
+</div>
 
 ### Interested in Exploring
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,linux&theme=dark" alt="Python, AI/ML, Linux" />
-  </a>
-</p>
 
-- **Future Domains:** Python, Artificial Intelligence (AI), Machine Learning (ML), Data Science, and Cybersecurity.
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python" />
+  <br/>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-1E3A8A?style=flat-square" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Machine%20Learning-1E3A8A?style=flat-square" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Cybersecurity-1E3A8A?style=flat-square" alt="Cybersecurity" />
+  <img src="https://img.shields.io/badge/Data%20Science-1E3A8A?style=flat-square" alt="Data Science" />
+</div>
 
-<br />
+<br/>
 
-<!-- ======================================================================= -->
-<!-- 4. LEARNING JOURNEY                                                     -->
-<!-- ======================================================================= -->
+---
 
-## Learning Journey & Roadmap
+<br/>
 
-As a beginner in computer engineering, I follow a structured progression to build practical engineering skills step by step:
+## Learning Journey
 
-| Phase | Focus Area | Key Objectives |
-| :--- | :--- | :--- |
-| **Phase 1: Foundations** *(Current)* | **Core Programming & Tools** | Strengthen programming fundamentals in C, practice algorithmic problem-solving, and master Git/GitHub workflows. |
-| **Phase 2: Expansion** *(Next)* | **Python & Software Development** | Learn Python, object-oriented programming (OOP), data structures, and build functional command-line and web projects. |
-| **Phase 3: Exploration** *(Future)* | **AI, ML & Data Science** | Understand data analysis, foundational machine learning algorithms, and how intelligent systems are trained and deployed. |
-| **Phase 4: Specialization** *(Future)* | **Cybersecurity & Systems** | Explore network fundamentals, Linux environments, system security principles, and defensive programming. |
-
-<br />
-
-<!-- ======================================================================= -->
-<!-- 5. PROJECTS                                                             -->
-<!-- ======================================================================= -->
-
-## Featured Projects
-
-> *I am currently focused on learning core programming concepts and building my first set of practical projects. Below are placeholders ready for my upcoming work.*
+A focused roadmap of the skills and understanding I am building.
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/aaditya-karn/PROJECT_1_REPO">Project Title 01 (Coming Soon)</a></h3>
-      <p>A foundational programming project built to apply core logic, structured problem-solving, and clean code practices.</p>
-      <p>
-        <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
-        <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-      </p>
-      <a href="https://github.com/aaditya-karn/PROJECT_1_REPO"><strong>View Repository →</strong></a>
+    <td valign="top" width="50%">
+
+**Foundations**
+
+- Strengthening programming fundamentals
+- Improving logical thinking and problem-solving
+- Building consistent coding habits
+
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/aaditya-karn/PROJECT_2_REPO">Project Title 02 (Coming Soon)</a></h3>
-      <p>A clean, responsive web interface built from scratch to practice semantic structure, modern layouts, and styling.</p>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
-      </p>
-      <a href="https://github.com/aaditya-karn/PROJECT_2_REPO"><strong>View Repository →</strong></a>
+    <td valign="top" width="50%">
+
+**Exploration**
+
+- Learning Python
+- Exploring Artificial Intelligence
+- Understanding Machine Learning
+
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+
+**Specialization**
+
+- Developing Cybersecurity fundamentals
+- Learning Data Science concepts
+- Studying algorithms and data structures
+
+    </td>
+    <td valign="top" width="50%">
+
+**Practice**
+
+- Building practical projects
+- Contributing to open source (future)
+- Collaborating and sharing knowledge
+
     </td>
   </tr>
 </table>
 
-<br />
+<br/>
 
-<!-- ======================================================================= -->
-<!-- 6. GITHUB STATISTICS                                                    -->
-<!-- ======================================================================= -->
+---
+
+<br/>
+
+## Projects / Portfolio
+
+I am currently focused on learning and building my first projects. This space will grow as I progress.
+
+<div align="center">
+
+| Project | Description | Tech Stack | Repository |
+| --- | --- | --- | --- |
+| *Coming Soon* | First hands-on project in progress | — | — |
+
+</div>
+
+> **Want to add a project?** Use this template:
+>
+> `| **Project Name** | Short description of what it does | HTML, CSS, C | [repo](https://github.com/aaditya-karn/repo-name) |`
+
+<br/>
+
+---
+
+<br/>
 
 ## GitHub Statistics
 
 <div align="center">
-  <!-- GitHub Profile Summary & Top Languages -->
-  <p>
-    <img height="175em" src="https://github-readme-stats.vercel.app/api?username=aaditya-karn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="Aaditya Karn's GitHub Stats" />
-    <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-karn&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="Top Languages" />
-  </p>
+  <img src="https://github-readme-stats.vercel.app/api?username=aaditya-karn&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&icon_color=60A5FA&text_color=BFDBFE" height="165" alt="GitHub Stats" />
+  &nbsp;
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaditya-karn&layout=compact&theme=tokyonight&hide_border=true&bg_color=1E293B&title_color=60A5FA&text_color=BFDBFE" height="165" alt="Top Languages" />
 
-  <!-- GitHub Contribution Streak -->
-  <p>
-    <img src="https://streak-stats.demolab.com?user=aaditya-karn&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8" alt="GitHub Streak" />
-  </p>
+  <br/><br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aaditya-karn&theme=tokyonight&hide_border=true&background=1E293B&ring=60A5FA&fire=60A5FA&currStreakLabel=60A5FA&sideLabels=BFDBFE&dates=94A3B8" alt="GitHub Streak" />
+
+  <br/><br/>
+
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aaditya-karn&bg_color=1E293B&color=BFDBFE&line=60A5FA&point=FFFFFF&hide_border=true" alt="Contribution Activity" />
 </div>
 
-<br />
+<br/>
 
-<!-- ======================================================================= -->
-<!-- 7. GITHUB CONTRIBUTION ACTIVITY                                         -->
-<!-- ======================================================================= -->
+---
 
-## Contribution Activity
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aaditya-karn&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&hide_border=true" alt="Aaditya Karn's Contribution Graph" />
-</div>
-
-<br />
-
-<!-- ======================================================================= -->
-<!-- 8. CONNECT WITH ME                                                      -->
-<!-- ======================================================================= -->
+<br/>
 
 ## Connect With Me
 
-I am always open to connecting with fellow students, developers, and mentors to discuss technology, programming, and learning opportunities.
-
-<p align="left">
-  <a href="https://github.com/aaditya-karn" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:YOUR_EMAIL@example.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
-<br />
-
-<!-- ======================================================================= -->
-<!-- 9. PERSONAL TOUCH & 10. FOOTER                                          -->
-<!-- ======================================================================= -->
-
 <div align="center">
-  <blockquote>
-    <em>"Learning something new every day, building step by step, and exploring the endless possibilities of technology."</em>
-  </blockquote>
-
-  <br />
-
-  <sub>Crafted by <strong>Aaditya Karn</strong> • Computer Engineering Student at ERC Dharan</sub>
+  <a href="https://github.com/aaditya-karn">
+    <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+    <img src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:YOUR_EMAIL">
+    <img src="https://img.shields.io/badge/Email-1E3A8A?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </div>
 
-<!--
-**aaditya-karn/aaditya-karn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br/>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<div align="center">
+
+> **"Learning every day, building with curiosity, and growing one line of code at a time."**
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B82F6,50:2563EB,100:1E3A8A&height=120&section=footer&font=Poppins&text=Aaditya%20Karn&fontSize=24&fontColor=FFFFFF" width="100%" />
+</div>
